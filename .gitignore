@@ -1,0 +1,26 @@
+# Build
+bin/
+obj/
+
+# IDE
+.idea/
+.vs/
+
+# Test
+TestResults/
+
+# User files
+*.user
+*.suo
+
+# Additional
+.vscode/
+*.log
+Archive/
+
+# Local settings
+appsettings.*.json
+
+# Documentation archives
+Archive/
+
